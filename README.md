@@ -1,4 +1,4 @@
-# Hi 👋, I'm Samatha Om 
+# Hi 👋, I'm Soundharya
 ### Lead Front-End Engineer | Full Stack Engineer
 
 I craft high-performance web applications and intuitive design systems. 
